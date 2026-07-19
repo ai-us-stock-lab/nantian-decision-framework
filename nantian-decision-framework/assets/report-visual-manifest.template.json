@@ -1,0 +1,61 @@
+{
+  "standard": "nantian-bc-v1",
+  "report_type": "company-analysis",
+  "investment_relevant": false,
+  "primary_reader": "",
+  "primary_decision": "",
+  "editable_source": "",
+  "pdf": "",
+  "chart_engine": "Observable Plot",
+  "vector_charts": true,
+  "figures": [
+    {
+      "title": "",
+      "type": "composition",
+      "takeaway": "",
+      "period": "",
+      "unit": "",
+      "source": "",
+      "actual_forecast_boundary": "not-applicable",
+      "file": ""
+    },
+    {
+      "title": "",
+      "type": "relationship",
+      "takeaway": "",
+      "period": "",
+      "unit": "not-applicable",
+      "source": "",
+      "actual_forecast_boundary": "not-applicable",
+      "file": ""
+    }
+  ],
+  "page_reviews": [
+    {
+      "role": "opening",
+      "screenshot": "",
+      "reviewed_at_100_percent": true
+    },
+    {
+      "role": "densest-table",
+      "screenshot": "",
+      "reviewed_at_100_percent": true
+    },
+    {
+      "role": "relationship-diagram",
+      "screenshot": "",
+      "reviewed_at_100_percent": true
+    }
+  ],
+  "visual_review": {
+    "text_readable": true,
+    "no_clipping": true,
+    "no_overlap": true,
+    "contrast_pass": true,
+    "table_spacing_pass": true,
+    "sources_and_units_visible": true,
+    "historical_forecast_distinct": true,
+    "all_pages_thumbnail_reviewed": true
+  }
+}
+

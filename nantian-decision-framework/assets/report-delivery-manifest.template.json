@@ -1,0 +1,51 @@
+{
+  "standard": "nantian-company-delivery-v1",
+  "company": "",
+  "report_type": "public-company-investment",
+  "research_date": "",
+  "delivery_index": "delivery_index.md",
+  "categories": {
+    "final_pdf": {
+      "label": "完整 PDF 报告",
+      "description": "",
+      "paths": []
+    },
+    "editable_report": {
+      "label": "可编辑完整报告",
+      "description": "",
+      "paths": []
+    },
+    "comparison_architecture": {
+      "label": "分维度比较架构",
+      "description": "",
+      "paths": []
+    },
+    "forecast_valuation_model": {
+      "label": "十年预测与估值模型",
+      "description": "",
+      "paths": []
+    },
+    "data_assumptions": {
+      "label": "原始数据、派生数据与假设",
+      "description": "",
+      "paths": []
+    },
+    "sources_evidence_gaps": {
+      "label": "来源目录、证据表与数据缺口",
+      "description": "",
+      "paths": []
+    },
+    "research_validation": {
+      "label": "研究验证说明",
+      "description": "",
+      "paths": []
+    }
+  },
+  "quality_status": {
+    "content_gate_passed": false,
+    "visual_gate_passed": false,
+    "model_checks_passed": false,
+    "pdf_page_review_passed": false
+  }
+}
+

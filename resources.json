@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "project": "nantian-decision-framework-share",
+  "resources": [
+    {
+      "type": "git_repository",
+      "name": "ai-us-stock-lab/nantian-decision-framework",
+      "purpose": "Publish and share the Nantian Decision Framework Codex skill",
+      "environment": "public",
+      "billing_cadence": "none",
+      "billing_amount": 0,
+      "currency": "USD",
+      "owner": "ai-us-stock-lab",
+      "status": "active",
+      "url": "https://github.com/ai-us-stock-lab/nantian-decision-framework",
+      "credential_ref": "manual:gh-cli-keyring",
+      "last_used_or_reviewed": "2026-07-20",
+      "review_date": "2026-10-20"
+    }
+  ]
+}
